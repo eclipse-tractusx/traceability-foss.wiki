@@ -1,3 +1,4 @@
+# !!!Warning - this is just a copy of IRS WIKI and will be updated soon!
 This page will guide you through the main lean principles applying to this project, its processes, how you can participate.
 
 # Vision and Mission Statement
