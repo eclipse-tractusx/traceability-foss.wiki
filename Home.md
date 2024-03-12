@@ -25,13 +25,15 @@ flowchart LR
     backlog([BACKLOG])
     next(NEXT)
     wip(WORK IN PROGRESS)
+    test(TEST)
     inr(IN REVIEW)
     done(DONE)
     0 --> inbox
     inbox -.->|refinement\nmeeting| backlog
     backlog -.->|iteration planning\nmeeting| next
     next -.-> wip
-    wip -.-> inr
+    wip -.-> test
+    test-.-> inr
     inr -.-> done
     style inbox fill:#2d333b,stroke:#444c56,stroke-width:0.5px,color:#768390
     style backlog fill:#4184e41a,stroke:#4184e466,stroke-width:0.5px,color:#539bf5
