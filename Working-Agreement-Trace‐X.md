@@ -76,3 +76,11 @@ The Scrum Master is responsible for leading any Scrum or Agile practices to enab
 * We always review existing PRs before starting work on a new task
 * We look through open PRs at the end of stand-up to make sure all PRs have reviewers.
 * Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> (link to Commit-Standards: [ConventionalCommits.org](https://www.conventionalcommits.org/en/v1.0.0/)) 
+
+## Code Review process
+1. Create a pull request in GitHub and link it in the story in Jira.
+2. Ask a team member to perform the review and assign the ticket accordingly. Assign the PR and the ticket to the team member. Note: reviews should take precedence over starting new stories. Getting some things done is better than starting many things. 
+3. The reviewer checks the implemented ticket for correctness, completeness and quality and leaves comments in the PR or the ticket if necessary.
+4. If the ticket is still in progress and not ready for review, mark the PR as a draft.
+5. If changes are necessary, assign the ticket back to the developer and repeat the cycle.
+6. To achieve a uniform standard, follow Google's Code Review Developer Guide as described here → [Google Code Review](https://google.github.io/eng-practices/review/)
