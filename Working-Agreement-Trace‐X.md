@@ -67,3 +67,12 @@ The Scrum Master is responsible for leading any Scrum or Agile practices to enab
 * Reduce queue lengths
 * Optimize time "in the zone"
 * Remediate legacy policies and practices 
+
+## Code Management
+* We follow the git flow branch naming convention for branches by using the following pattern '<chore|feature|fix>/<GitHub_ID>-<description>'
+* Hence, the task number is identified, e.g. `feature/#123-add-working-agreement`
+* We merge all code into main branches through PRs
+* All PRs are reviewed by one person from the team
+* We always review existing PRs before starting work on a new task
+* We look through open PRs at the end of stand-up to make sure all PRs have reviewers.
+* Commits according to the following convention: <type>(optional scope):[<Ticket_ID>] <description> (link to Commit-Standards: [ConventionalCommits.org](https://www.conventionalcommits.org/en/v1.0.0/)) 
