@@ -110,6 +110,17 @@ Steps:
 * [GitHub Documentation](https://catenax-ng.github.io/tx-traceability-foss/docs/)
 * Product documentation is managed here: https://github.com/eclipse-tractusx/traceability-foss/tree/main/docs/src/docs
  
+# Definition of Ready (DoR)
+
+- Issue The User Story has a short and comprehensive summary/title
+- Person, who is responsible for getting the user story within one iteration done.
+- User Story As a <type of user>, I want <specific goal> so that <specific reason>.
+- Linked Issues is used to show up dependencies and links to parent features
+- The User Story is estimated (Story Points) (e.g. using the Fibonacci sequence). (The effort involved in documentation, creation of test cases, implementation of the non-functional requirements, if applicable, etc. must also be taken into consideration.)
+- The User Story has sufficient acceptance criteria and is accepted by the team
+- Acceptance Criteria is written in the GIVEN-WHEN-THEN format, if applicable.
+- The non-functional requirements applicable to the User Story are mentioned and accepted by the team
+
 # Definition of Done
 | Item | Checklist Definition of Done (DoD) | Comment |
 | ----- | :------------------------------------------: | :----------: |
